@@ -1,0 +1,21 @@
+.env
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+.DS_Store
+
+# Uploaded documents
+uploads/
+Documents/PDFs/
+Documents/
+
+# Vector database
+qdrant_storage/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
